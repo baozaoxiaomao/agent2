@@ -17,7 +17,8 @@
 
 ## 🏗️ 系统架构
 
-![agent1](E:\CLASS\big_modle\任务\实验报告\agent1.png)
+<img width="1477" height="2500" alt="agent1" src="https://github.com/user-attachments/assets/1f04d3f5-daad-4f83-83ae-6a3e7558709c" />
+
 
 系统采用分层架构设计：
 
@@ -86,7 +87,8 @@ python agent.py
 
 ## 📊 实验结果
 
-![agent2](E:\CLASS\big_modle\任务\实验报告\agent2.png)
+<img width="843" height="601" alt="agent2" src="https://github.com/user-attachments/assets/3789286d-6dd5-4a32-874a-67303e1ceaa0" />
+
 
 ### 整体性能对比
 
@@ -98,7 +100,8 @@ python agent.py
 | 工具调用准确率 | - | 91.2% | - |
 | 用户满意度评分 | 3.6/5 | 4.5/5 | +0.9 |
 
-![agent3](E:\CLASS\big_modle\任务\实验报告\agent3.png)
+<img width="885" height="606" alt="agent3" src="https://github.com/user-attachments/assets/e7e4afdc-dda8-47b0-9230-2ad63fa5992c" />
+
 
 ### 不同查询类型性能对比
 
